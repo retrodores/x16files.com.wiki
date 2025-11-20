@@ -24,6 +24,9 @@ Full YAML Entry:
   author:
     - name: "Irmen de Jong"
       email: ""                                # can be blank
+  coauthors:
+    - name: "Joe Smith"
+      email:
   version: "None"                              # free-form text; e.g., "1.0.0"
   license: ""                                  # optional (e.g., MIT, GPL-3.0)
   status: "active"                             # one of: active, abandoned
