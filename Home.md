@@ -4,18 +4,24 @@ Minimal JSON Entry:
 
 ```
 {
-  "appid": "1000coinstatistic",
+  "appid": "someunqiuekeyphrase",
   "author": {
-    "name": "Xiphod"
+    "name": "Author's Name or Handle"
   },
   "category": "Tools",
-  "description": "Neil deGrasse Tyson proposed a thought experiment involving 1000 coin flips. The intent was to show that within any random sample, there is bound to be a consistent winner that our human minds term as lucky.",
-  "name": "1000COIN Statistics Simulator",
+  "description": "...",
+  "name": "Use Regular Capitalization",
   "urls": {
-    "x16forum": "https://cx16forum.com/forum/viewtopic.php?t=7944&sid=5a303c5195eb93a4d305dc21389930e2"
+    "x16forum": "...",
+    "source" : "...",
+    "download" : "..."
   },
-  "version": ""
+  "version": "...3",
+  "extra": {
+    "last_updated": "2026-01-02"
+  }
 }
+
 ```
 
 Full JSON Entry:
